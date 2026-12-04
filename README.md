@@ -47,7 +47,7 @@ npx skills add ethelyangwink/ey --skill xhs-memo-image-text
 
 - `xhs-memo-image-text`：将现成文字制作成 1440×1920 的备忘录图文 PNG，包含固定导航 SVG、粉色高亮和排版规范。
 
-该图文 skill 当前保留原有本机共享规则路径，使用时需确保 `SKILL.md` 中引用的敏感词词库及相关写作规则可访问，或按自己的环境调整路径。
+该图文 skill 已包含发布用词词库、写作原则、Bullet Point 规则、视觉规范和固定导航 SVG，安装后通过相对路径读取。运行需要支持本地文件读写、联网查询及确定性 PNG 排版导出的 Agent 环境；未安装苹方字体时使用替代字体，换行可能略有差异。
 
 ### 剪视频 skill 的首次使用
 
