@@ -1,6 +1,6 @@
 # ey
 
-可安装的 Codex skills 集合，目前包含中文简历写作 skill。
+可安装的 Codex skills 集合，包含中文简历写作、口播视频剪辑和小红书备忘录图文 skill。
 
 ## 安装
 
@@ -22,6 +22,12 @@ npx skills add ethelyangwink/ey --skill resume-writing
 npx skills add ethelyangwink/ey --skill capcutmate-jianying-editing
 ```
 
+只安装小红书备忘录图文 skill：
+
+```bash
+npx skills add ethelyangwink/ey --skill xhs-memo-image-text
+```
+
 安装后重新启动 Codex，会话即可识别新增 skill。
 
 ## 安装后提醒：如何找到 Word 简历模板
@@ -38,6 +44,10 @@ npx skills add ethelyangwink/ey --skill capcutmate-jianying-editing
 
 - `resume-writing`：先核对岗位与公司业务，再按用户意图控制中文简历的改写尺度。
 - `capcutmate-jianying-editing`：中文口播视频精剪，覆盖重录清理、停顿处理、可编辑字幕和剪映草稿验收。
+
+- `xhs-memo-image-text`：将现成文字制作成 1440×1920 的备忘录图文 PNG，包含固定导航 SVG、粉色高亮和排版规范。
+
+该图文 skill 当前保留原有本机共享规则路径，使用时需确保 `SKILL.md` 中引用的敏感词词库及相关写作规则可访问，或按自己的环境调整路径。
 
 ### 剪视频 skill 的首次使用
 

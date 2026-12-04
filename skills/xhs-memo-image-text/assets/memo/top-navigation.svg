@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1179" height="200" viewBox="0 0 1179 200">
+  <title>备忘录顶部导航：返回、撤销、分享、更多</title>
+  <desc>按参考截图描形的固定素材，已移除顶部140px状态栏；非苹果官方图标资源。</desc>
+  <defs>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fafafa" stop-opacity=".86"/><stop offset="1" stop-color="#ffffff" stop-opacity=".94"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000" flood-opacity=".025"/></filter>
+  </defs>
+  <g fill="url(#glass)" stroke="#cecece" stroke-width="1.5" filter="url(#shadow)">
+    <circle cx="114.5" cy="103.5" r="67"/>
+    <circle cx="727.5" cy="103.5" r="67"/>
+    <rect x="828.5" y="36.5" width="304" height="134" rx="67"/>
+  </g>
+  <g fill="none" stroke="#111" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round">
+    <path id="back" d="M122 79 L96 104 L122 129"/>
+    <path id="undo" d="M718 77 L698 96 L718 115 M699 96 H731 C745 96 754 102 754 114 C754 125 747 132 737 132 H724"/>
+    <path id="share-box" d="M887 89 H884 C876 89 873 94 873 102 V123 C873 131 877 135 885 135 H912 C920 135 924 131 924 123 V102 C924 94 920 89 912 89 H910"/>
+    <path id="share-arrow" d="M899 110 V68 M888 79 L899 68 L910 79"/>
+  </g>
+  <g fill="#111"><circle cx="1038" cy="104" r="6.2"/><circle cx="1062" cy="104" r="6.2"/><circle cx="1086" cy="104" r="6.2"/></g>
+</svg>

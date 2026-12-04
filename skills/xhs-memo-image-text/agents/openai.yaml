@@ -1,0 +1,4 @@
+interface:
+  display_name: "小红书备忘录图文"
+  short_description: "将现成文字按小红书发布及备忘录排版规则制作成可发布的系列图片"
+  default_prompt: "使用 $xhs-memo-image-text，把这份文字制作成小红书备忘录图文。"
